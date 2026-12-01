@@ -1,19 +1,25 @@
+<!-- ==========================================
+     PROFILE HEADER
+========================================== -->
 
 <div align="center">
 
-# Hi, I'm Jeep Washington
+<img src="./banner.jpg" alt="Jeffrey C. Bonina Banner" width="100%" />
+
+<br />
+
+# Hi, I'm Jeffrey C. Bonina
 
 ### Aspiring Software Engineer
 
-I’m passionate about building modern, scalable, and user-focused software applications.  
-I enjoy developing web, mobile, backend, and cloud-based solutions.
+Building modern web, mobile, backend, and cloud-based applications.
 
 <p>
   <a href="https://github.com/jeepwashington22">
-    <img src="https://img.shields.io/github/followers/jeepwashington22?label=Followers&style=for-the-badge&color=181717&logo=github" alt="GitHub Followers" />
+    <img src="https://img.shields.io/badge/GitHub-jeepwashington22-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://github.com/jeepwashington22?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-Visit%20My%20Work-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=jeepwashington22&style=for-the-badge&color=blue" alt="Profile Views" />
 </p>
@@ -24,11 +30,15 @@ I enjoy developing web, mobile, backend, and cloud-based solutions.
 
 ## About Me
 
-- I’m an aspiring software engineer focused on creating practical and impactful digital solutions.
-- I enjoy working across frontend, backend, mobile development, and cloud technologies.
-- I’m continuously learning new tools, frameworks, and software engineering practices.
-- I’m interested in collaborating on innovative projects and open-source contributions.
-- My goal is to build reliable, accessible, and scalable applications.
+Hello! I’m **Jeffrey C. Bonina**, an aspiring software engineer passionate about creating useful, reliable, and user-focused digital solutions.
+
+I enjoy building applications across web, mobile, backend, and cloud environments. I am continuously improving my development skills, learning modern technologies, and exploring better ways to design and develop software.
+
+- Currently growing as a software engineer
+- Interested in full-stack, mobile, and backend development
+- Passionate about solving real-world problems through technology
+- Enjoy learning new tools, frameworks, and development practices
+- Open to collaboration, innovative projects, and open-source contributions
 
 ---
 
@@ -36,31 +46,37 @@ I enjoy developing web, mobile, backend, and cloud-based solutions.
 
 ### Languages and Frameworks
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,typescript,laravel,php,python,flutter,kotlin,java,javascript,reactnative" alt="Languages and Frameworks" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,typescript,laravel,php,python,flutter,kotlin,java,javascript" alt="Languages and Frameworks" />
 </p>
 
-### Developer Tools and Platforms
-
 <p>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+</p>
+
+### Developer Tools, Databases, and Platforms
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=vscode,figma,supabase,firebase,mongodb,sentry,docker,vercel,railway" alt="Developer Tools and Platforms" />
 </p>
 
-<p>
+### AI and Product Development Tools
+
+<p align="left">
   <img src="https://img.shields.io/badge/Lovable-000000?style=for-the-badge&logoColor=white" alt="Lovable" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Google Gemini" />
 </p>
 
 ---
 
-## What I Build
+## Technologies I Work With
 
 ```text
-Frontend Development     React, TypeScript, JavaScript
-Backend Development      Laravel, PHP, Python
-Mobile Development       Flutter, Kotlin, Java, React Native
-Databases                MongoDB, Firebase, Supabase
-Cloud and Deployment     Vercel, Railway, Firebase
-Development Workflow     Docker, VS Code, Sentry
-UI and Product Design    Figma, Lovable
-AI-Assisted Development  Gemini
+Frontend Development      React, TypeScript, JavaScript
+Backend Development       Laravel, PHP, Python
+Mobile Development        Flutter, Kotlin, Java, React Native
+Databases                 MongoDB, Firebase, Supabase
+Cloud and Deployment      Vercel, Railway, Firebase
+Development Tools         VS Code, Docker, Sentry
+UI and Product Design     Figma, Lovable
+AI-Assisted Development   Google Gemini
