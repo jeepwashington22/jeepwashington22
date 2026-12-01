@@ -80,3 +80,12 @@ Cloud and Deployment      Vercel, Railway, Firebase
 Development Tools         VS Code, Docker, Sentry
 UI and Product Design     Figma, Lovable
 AI-Assisted Development   Google Gemini
+```
+
+---
+
+## 3D Contribution Graph
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" width="100%" />
+</p>
